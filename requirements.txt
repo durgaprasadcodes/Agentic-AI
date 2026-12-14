@@ -24,6 +24,7 @@ langchain-google-genai
 # Vector Databases
 faiss-cpu
 langchain-postgres
+asyncpg
 psycopg2-binary
 
 # Embeddings & Reranking
