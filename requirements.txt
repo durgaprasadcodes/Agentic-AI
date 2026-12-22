@@ -12,6 +12,7 @@ python-docx
 python-pptx
 openpyxl
 pandas
+langchain-pymupdf4llm
 
 # Text Splitting
 langchain-text-splitters
