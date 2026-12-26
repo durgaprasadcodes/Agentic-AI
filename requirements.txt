@@ -48,6 +48,7 @@ mcp[cli]
 
 arxiv
 pyowm 
+pygetwindow
 youtube-search 
 langchain-tavily 
 langchain-experimental
