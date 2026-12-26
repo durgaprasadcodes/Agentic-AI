@@ -45,3 +45,15 @@ langgraph-checkpoint
 
 # MCP Server
 mcp[cli]
+
+arxiv
+pyowm 
+youtube-search 
+langchain-tavily 
+langchain-experimental
+
+# playwright
+beautifulsoup4 
+lxml
+
+langchain-google-community[gmail]

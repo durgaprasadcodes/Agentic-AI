@@ -1,0 +1,15 @@
+arxiv
+pyowm 
+youtube-search 
+langchain-tavily 
+langchain-experimental
+
+playwright
+beautifulsoup4 
+lxml
+
+python-dotenv
+langchain-core
+langchain-community 
+langchain-google-genai
+langchain-google-community[gmail]
